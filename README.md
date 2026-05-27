@@ -1,26 +1,23 @@
-# log-triage-agent — JavaScript / Node.js
+# log-triage-agent — Python
 
-MCP Server — Error Log Analysis Agent
+Error Log Analysis Agent — Python version
 
-## Run on StackBlitz (no install needed)
-1. Go to stackblitz.com/fork/node
-2. Delete index.js, create folders: src  logs  reports
-3. Paste each file from src/ into the src folder on StackBlitz
-4. Paste test.log into the logs folder
-5. In the terminal: node src/demo.js
-6. Open reports/report.html to view the report
+## How to Run
+No dependencies needed. Just Python 3.8+.
 
-## Run Locally
 ```
-npm install
-node src/demo.js
+python src/demo.py
 ```
+
+Open reports/report.html in your browser to see the full report.
 
 ## Files
-- src/knowledgeBase.js   — 14 known error patterns with root causes and fix steps
-- src/logParser.js       — reads log files in 6 different formats
-- src/triageEngine.js    — matches errors against the knowledge base
-- src/reportGenerator.js — builds the HTML report
-- src/demo.js            — standalone runner, no Claude needed
-- src/server.js          — MCP server for Claude Desktop
-- logs/test.log          — sample log with 3 servers
+- src/knowledge_base.py   — 14 known error patterns with root causes and fix steps
+- src/log_parser.py       — reads log files in 6 different formats
+- src/triage_engine.py    — matches errors against the knowledge base
+- src/report_generator.py — builds the HTML report
+- src/demo.py             — run this to see everything working
+- logs/test.log           — sample log with 3 servers
+
+## Adding New Patterns
+Add one entry to knowledge_base.py. No other files change.

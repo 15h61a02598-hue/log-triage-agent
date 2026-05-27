@@ -1,0 +1,18 @@
+# HARDWARE TEST LOG
+
+[2026-05-27 08:00:01] INFO  System boot on server=QA-Rig-07
+[2026-05-27 08:01:15] ERROR Memory test FAIL on server=QA-Rig-07 Uncorrectable ECC error at Slot B1
+[2026-05-27 08:01:16] ERROR server=QA-Rig-07 DIMM B1 row hammer vulnerability pattern identified
+[2026-05-27 08:01:18] WARN  server=QA-Rig-07 correctable ECC errors threshold warning
+[2026-05-27 08:02:50] ERROR CPU thermal throttling ACTIVATED on server=QA-Rig-07
+[2026-05-27 08:02:45] WARN  server=QA-Rig-07 Core 7 temperature: 94C approaching thermal throttle
+[2026-05-27 08:04:30] ERROR server=PROD-Node-02 SMART attribute 197 Current Pending Sectors: 14
+[2026-05-27 08:04:31] ERROR server=PROD-Node-02 SMART attribute 198 Uncorrectable Sector Count: 3
+[2026-05-27 08:04:32] WARN  server=PROD-Node-02 Drive health score: 62/100 Below acceptable threshold
+[2026-05-27 08:05:20] ERROR server=PROD-Node-02 Packet loss: 8.3% on throughput test
+[2026-05-27 08:05:21] ERROR server=PROD-Node-02 CRC errors: 412 in 60 seconds
+[2026-05-27 08:05:22] WARN  server=PROD-Node-02 NIC driver version 4.1.2 known packet loss bug in versions 4.0.x
+[2026-05-27 08:06:00] ERROR Kernel panic on server=EDGE-Host-11 VFS Unable to mount root fs
+[2026-05-27 08:06:02] WARN  Systemd service data-collector failed to start on server=EDGE-Host-11
+[2026-05-27 08:06:03] WARN  OOM Killer invoked on server=EDGE-Host-11
+[2026-05-27 08:07:00] INFO  Diagnostic suite COMPLETE
